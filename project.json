@@ -1,0 +1,22 @@
+{
+  "imageUrl": "https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/NS4.png",
+  "screenshots": [
+    "https://e.radikal.host/2026/01/12/NS4_2025.jpg",
+    "https://e.radikal.host/2026/01/12/ss_antre_01-08-26_23-58-51_l12_stancia.jpg",
+    "https://e.radikal.host/2026/01/12/ss_antre_01-08-26_23-58-51_l12_stancia.jpg"
+  ],
+  "locales": {
+    "en": {
+      "name": "New Story 4",
+      "description": "A reimagining of the global story mod for Shadow of Chernobyl.\n A new storyline is added to the original plot, continuing the events of Clear Sky and linking the first two parts of the trilogy into a coherent story.\n Marked One remembers nothing, but Scar remembers everything."
+    },
+    "ru": {
+      "name": "Новый Сюжет 4",
+      "description": "Переработка глобального сюжетного мода на Тень Чернобыля.\n В оригинальный сюжет добавляется новая сюжетная линия, продолжающая события 'Чистого Неба' и логически связывающий первые две части трилогии.\n Меченый ничего не помнит, а вот Шрам помнит всё."
+    },
+    "uk": {
+      "name": "Нова Історія 4",
+      "description": "Переосмислення глобального сюжетного моду для «Тіні Чорнобиля».\n До оригінального сюжету додається нова сюжетна лінія, що продовжує події «Чистого Неба» та логічно пов’язує перші дві частини трилогії.\n Мічений нічого не пам’ятає, а Шрам пам’ятає все."
+    }
+  }
+}
