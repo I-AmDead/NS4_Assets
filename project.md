@@ -1,4 +1,11 @@
+---
+title: Markdig syntax reference for the launcher
+language: en
+---
+
 # Markdig syntax reference for the launcher
+
+[TOC]
 
 This page is a visual smoke-test document for the launcher Markdown viewer. It covers CommonMark, GitHub Flavored Markdown, Markdig's advanced extensions, the project's `buttons`/`spoiler` containers, and the project-page HTML forms.
 
@@ -10,6 +17,10 @@ This page is a visual smoke-test document for the launcher Markdown viewer. It c
 #### Heading level 4
 ##### Heading level 5
 ###### Heading level 6
+
+Headings receive automatic anchor IDs, and this one also has a custom ID: [jump to this heading](#custom-heading-id).
+
+## Custom heading ID {#custom-heading-id}
 
 **Bold**, *italic*, ***both***, ~~strikethrough~~, ++inserted text++, ==highlighted text==, ~subscript~, ^superscript^, and `inline code`.
 
@@ -80,6 +91,8 @@ Ordered-list markers beyond decimal (`a.`, `A.`, `i.`, `I.`) are enabled by Mark
 
 a. First alphabetic item
 b. Second alphabetic item
+i. First Roman item
+ii. Second Roman item
 
 ## Markdig advanced extensions
 
@@ -103,12 +116,18 @@ Footnote reference[^sample].
 ^^ Footer text rendered by Markdig's footer extension.
 
 $$
-x^2 + y^2 = z^2
+\int_0^\infty e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
 $$
+
+Inline math also works: $E = mc^2$.
 
 ```mermaid
 graph TD
   A[Start] --> B[Finish]
+```
+
+```nomnoml
+[Launcher] -> [Markdig]
 ```
 
 ![Embedded media](https://youtu.be/dQw4w9WgXcQ)
@@ -125,6 +144,12 @@ Custom Markdig container.
 
 **# Centered heading{style="text-align: center;"}**
 
+## Other built-in extensions
+
+The table of contents above is generated from headings by Markdig's TOC extension. This page also exercises YAML front matter, HTML attributes, automatic heading IDs, globalization, line anchors, referral attributes, and Bootstrap HTML classes.
+
+العربية RTL: يعالج امتداد Globalization اتجاه الفقرة تلقائيًا.
+
 <details>
 <summary>Native HTML details</summary>
 
@@ -134,8 +159,6 @@ Details body with **Markdown** inside.
 ## Other Markdig syntaxes
 
 ~~Delete~~ and ==mark==; smart punctuation: "quotes" and -- dashes...
-
-<!-- HTML comments are intentionally ignored by the viewer. -->
 
 ---
 
