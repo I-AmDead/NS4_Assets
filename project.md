@@ -76,6 +76,11 @@ public static string Greeting(string name) => $"Hello, {name}!";
 | first | second |
 +-------+--------+
 
+Ordered-list markers beyond decimal (`a.`, `A.`, `i.`, `I.`) are enabled by Markdig's list extras extension.
+
+a. First alphabetic item
+b. Second alphabetic item
+
 ## Markdig advanced extensions
 
 *[GFM]: GitHub Flavored Markdown
@@ -95,9 +100,18 @@ Footnote reference[^sample].
 ![Figure image](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png)
 ^^^
 
+^^ Footer text rendered by Markdig's footer extension.
+
 $$
 x^2 + y^2 = z^2
 $$
+
+```mermaid
+graph TD
+  A[Start] --> B[Finish]
+```
+
+![Embedded media](https://youtu.be/dQw4w9WgXcQ)
 
 ::: warning
 Custom Markdig container.
@@ -107,7 +121,7 @@ Custom Markdig container.
 
 <p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png" alt="Centered image" width="400"></p>
 
-<span style="color: #e65c00;"><strong>Orange inline text.</strong></span>
+<span style="color: #e65c00;">**Orange inline text.**</span>
 
 **# Centered heading{style="text-align: center;"}**
 
