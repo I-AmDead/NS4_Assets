@@ -48,8 +48,11 @@
 <details>
 <summary>Screenshots</summary>
 
-<p align="center"><img src="https://e.radikal.host/2026/01/12/NS4_2025.jpg" alt="New Story 4 screenshot collage"></p>
-<p align="center"><img src="https://e.radikal.host/2026/01/12/ss_antre_01-08-26_23-58-51_l12_stancia.jpg" alt="In-game screenshot at the Chernobyl Nuclear Power Plant"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/1.png" alt="Screenshot 1"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/2.png" alt="Screenshot 2"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/3.png" alt="Screenshot 3"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/4.png" alt="Screenshot 4"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/5.png" alt="Screenshot 5"></p>
 
 </details>
 
