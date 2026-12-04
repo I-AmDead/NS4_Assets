@@ -1,12 +1,26 @@
-# Новый Сюжет 4 {.text-center}
+::: project-name
+NS 4
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/NS4.png" alt="Обложка «Новый Сюжет 4»" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Карточка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/NS4.png)
+:::
+
+::: cover
+![Обложка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/NS4.png)
+:::
+
+::: screenshots
+![Скриншот 1](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/1.png)
+![Скриншот 2](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/2.png)
+![Скриншот 3](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/3.png)
+![Скриншот 4](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/4.png)
+![Скриншот 5](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [Тема на AP-PRO][ap-pro]
 :::
-
----
 
 <span style="color: #f0a25b;">**Автор оригинала**</span> · Dan  
 <span style="color: #f0a25b;">**Переработка NS4**</span> · antreg  
@@ -42,17 +56,6 @@
 <summary>Ссылки на скачивание</summary>
 
 - **OGSR Store** — кнопка **Скачать** внизу карточки.
-
-</details>
-
-<details>
-<summary>Скриншоты</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/1.png" alt="Скриншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/2.png" alt="Скриншот 2"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/3.png" alt="Скриншот 3"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/4.png" alt="Скриншот 4"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/5.png" alt="Скриншот 5"></p>
 
 </details>
 

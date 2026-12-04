@@ -1,12 +1,26 @@
-# New Story 4 {.text-center}
+::: project-name
+NS 4
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/NS4.png" alt="New Story 4 cover" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Card](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/NS4.png)
+:::
+
+::: cover
+![Cover](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/NS4.png)
+:::
+
+::: screenshots
+![Screenshot 1](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/1.png)
+![Screenshot 2](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/2.png)
+![Screenshot 3](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/3.png)
+![Screenshot 4](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/4.png)
+![Screenshot 5](https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [AP-PRO project thread][ap-pro]
 :::
-
----
 
 <span style="color: #f0a25b;">**Original author**</span> · Dan  
 <span style="color: #f0a25b;">**NS4 rework**</span> · antreg  
@@ -42,17 +56,6 @@
 <summary>Download links</summary>
 
 - **OGSR Store** — click **Download** at the bottom of the card.
-
-</details>
-
-<details>
-<summary>Screenshots</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/1.png" alt="Screenshot 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/2.png" alt="Screenshot 2"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/3.png" alt="Screenshot 3"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/4.png" alt="Screenshot 4"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/NS4_Assets/main/screenshots/5.png" alt="Screenshot 5"></p>
 
 </details>
 
